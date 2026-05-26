@@ -1,0 +1,40 @@
+.mainContainer {
+  background-color: black;
+}
+
+.flexContainer {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  color: white;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.inputContainer {
+  background-color: black;
+  color: white;
+}
+
+.progressContainer {
+  width: 280px;
+  background-color: #ddd;
+  height: 20px;
+  margin-top: 20px;
+}
+
+.buttonContainer {
+  border-radius: 10px;
+  background-color: blue;
+  color: white;
+  border: 1px solid black;
+  padding: 8px 20px;
+}
